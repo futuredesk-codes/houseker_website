@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { Logomark, SocialInstagram, SocialFacebook, SocialX, SocialLinkedin } from './icons'
+import { Logomark, SocialInstagram, SocialFacebook, SocialX } from './icons'
 import './Footer.css'
 
 const COLUMNS = [
@@ -48,10 +48,30 @@ export default function Footer() {
             anywhere in the world — done right, done remote.
           </p>
           <div className="site-footer__social">
-            <a href="#" aria-label="Instagram"><SocialInstagram /></a>
-            <a href="#" aria-label="Facebook"><SocialFacebook /></a>
-            <a href="#" aria-label="X"><SocialX /></a>
-            <a href="#" aria-label="LinkedIn"><SocialLinkedin /></a>
+            <a
+              href="https://www.instagram.com/houseker_?cnvx=MW5tOGV6NWFsbmljaQ%3D%3D&utm_source=qr"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+            >
+              <SocialInstagram />
+            </a>
+            <a
+              href="https://www.facebook.com/share/1EVkgwKtCB/?mibextid=wwXIfr"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+            >
+              <SocialFacebook />
+            </a>
+            <a
+              href="https://x.com/houseker_?s=11&t=tXfhTeEePpn4FusT5231Mw"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="X"
+            >
+              <SocialX />
+            </a>
           </div>
         </div>
 

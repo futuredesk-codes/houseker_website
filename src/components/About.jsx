@@ -22,7 +22,7 @@ export default function About() {
             <span className="text-coral">abroad</span> &amp; home.
           </h2>
           <p className="about__sub">
-            Chinar Estates exists to give Kashmiri property owners and overseas investors
+            Houseker Estates exists to give Kashmiri property owners and overseas investors
             complete peace of mind. Managing property from miles away shouldn't be
             demanding — we make it effortless.
           </p>

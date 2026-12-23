@@ -5,7 +5,7 @@ import './Testimonials.css'
 const TESTIMONIALS = [
   {
     quote:
-      'I was worried about my inherited land in Srinagar being encroached. Chinar Estates sent their team within days, got matched against government report, and resolved everything legally.',
+      'I was worried about my inherited land in Srinagar being encroached. Houseker Estates sent their team within days, got matched against government report, and resolved everything legally.',
     name: 'Tariq Mahmood',
     location: 'United Kingdom',
   },
